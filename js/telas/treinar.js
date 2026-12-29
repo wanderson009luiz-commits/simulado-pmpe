@@ -36,7 +36,7 @@ export function telaTreinar(ctx) {
     const soma = assuntos.reduce((s, t) => s + peso.get(t.id), 0);
     const nivel = assuntos.reduce((s, t) => s + peso.get(t.id) * dom.get(t.id).p, 0) / soma;
     return h('section', { class: 'cartao' },
-      h('div', { class: 'linha' }, h('h2', {}, d.nome),
+      h('div', { class: 'linha titulo' }, h('h2', {}, d.nome),
         botao('Treinar 10', () => treinar(d.curta, embaralhado(ativos.map((t) => t.id)), 10), 'primario', { disabled: !ativos.length })),
       h('div', { class: 'linha' }, barra(nivel, `Domínio ${pct(nivel)}`), h('span', { class: 'suave' }, pct(nivel))),
       h('details', {},
