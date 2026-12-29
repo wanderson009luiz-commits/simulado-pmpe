@@ -1,0 +1,17 @@
+{
+  "name": "alvorada",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Alvorada: simulado de estudo para soldado da PM de Pernambuco (não oficial).",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node tests/e2e/run.mjs e2e-prints"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

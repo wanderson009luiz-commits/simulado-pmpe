@@ -1,0 +1,223 @@
+const F_PATR = 'Iphan, registros de bens culturais imateriais de Pernambuco; Brasil de Fato, Missa do Vaqueiro';
+const F_ASSOC = 'Iphan, registros do Frevo, do Maracatu de Baque Solto, do Cavalo-Marinho e da Ciranda';
+const F_XANGO = 'CAMPOS, Z. D. P. (artigo em Dialnet) e repositório da UFPE, estudos sobre o Xangô do Recife';
+const F_MARAC = 'Redalyc e revistas da USP, estudos sobre o maracatu nação';
+const F_TAMB = 'Folha de Pernambuco e repositório da UFPE, Noite dos Tambores Silenciosos';
+const F_CUPIM = 'Revista Topoi (UFRJ) e Revista CLIO (UFPE), estudos sobre o Clube do Cupim';
+const F_ABOL = 'Revista CLIO (UFPE), estudos sobre a abolição em Pernambuco';
+const F_SOLANO = 'Anais da ANPUH-PB e portal Literafro (UFMG), Solano Trindade';
+const F_CONG = 'Anais da ANPUH-PB, sobre o Congresso Afro-Brasileiro de 1934';
+const F_REPR = 'ANPUH e repositório da UFPE sobre a repressão aos terreiros no Estado Novo; Iphan, parecer do Frevo';
+
+export default [
+  {
+    id: 'his-cultura-013',
+    t: 'his.cultura',
+    d: 2,
+    q: 'São manifestações ou festejos ligados à cultura popular de Pernambuco, EXCETO',
+    o: [
+      'o Boi-Bumbá disputado no bumbódromo de Parintins.',
+      'o maracatu nação das comunidades do Recife.',
+      'a ciranda praticada na Ilha de Itamaracá.',
+      'o cavalo-marinho da Zona da Mata Norte.',
+      'a Missa do Vaqueiro celebrada em Serrita.',
+    ],
+    w: [
+      'É pernambucano: o maracatu nação é registrado pelo Iphan.',
+      'É pernambucana: a ciranda tem forte tradição em Itamaracá.',
+      'É pernambucano: brincadeira ligada ao ciclo natalino.',
+      'É pernambucana: homenageia o vaqueiro Raimundo Jacó.',
+    ],
+    e: 'O Festival de Parintins é do Amazonas.',
+    f: F_PATR,
+  },
+  {
+    id: 'his-cultura-014',
+    t: 'his.cultura',
+    d: 3,
+    q: 'Relacione as manifestações às suas características.\n1. Frevo\n2. Maracatu de baque solto\n3. Ciranda\n4. Cavalo-marinho\n( ) caboclos de lança com golas bordadas\n( ) passo acrobático, muitas vezes com sombrinha\n( ) brincadeira com figuras mascaradas no ciclo natalino\n( ) roda de participantes de mãos dadas\nA sequência correta, de cima para baixo, é:',
+    o: [
+      '2 – 1 – 4 – 3.',
+      '1 – 2 – 4 – 3.',
+      '2 – 1 – 3 – 4.',
+      '4 – 1 – 2 – 3.',
+      '2 – 3 – 4 – 1.',
+    ],
+    w: [
+      'O caboclo de lança é do maracatu, e o passo é do frevo.',
+      'A roda de mãos dadas é a ciranda, e não o cavalo-marinho.',
+      'O caboclo de lança pertence ao maracatu de baque solto.',
+      'O passo com sombrinha é do frevo, e não da ciranda.',
+    ],
+    e: 'Lança: maracatu rural. Passo: frevo. Figuras no Natal: cavalo-marinho. Mãos dadas: ciranda.',
+    f: F_ASSOC,
+  },
+  {
+    id: 'his-afro-001',
+    t: 'his.afro',
+    d: 2,
+    q: 'Em Pernambuco, o culto aos orixás de tradição africana, sobretudo de matriz nagô, ficou popularmente conhecido como',
+    o: [
+      'Xangô.',
+      'Tambor de Mina.',
+      'Batuque.',
+      'Umbanda.',
+      'Candomblé de Caboclo.',
+    ],
+    w: [
+      'Nome típico da religião no Maranhão.',
+      'Nome usado no Rio Grande do Sul.',
+      'Religião que se organizou no Sudeste no século XX.',
+      'Vertente associada principalmente à Bahia.',
+    ],
+    e: 'No Recife, o nome de um orixá passou a designar a própria religião.',
+    f: F_XANGO,
+  },
+  {
+    id: 'his-afro-002',
+    t: 'his.afro',
+    d: 2,
+    q: 'A origem do maracatu nação costuma ser associada pelos estudiosos',
+    o: [
+      'às coroações de reis do Congo, ligadas às irmandades de negros.',
+      'às procissões organizadas pelos holandeses no Recife do século XVII.',
+      'aos torneios de cavalaria trazidos pelos donatários portugueses.',
+      'às festas de colheita dos imigrantes europeus instalados no Agreste.',
+      'aos desfiles cívicos criados nos primeiros anos da República.',
+    ],
+    w: [
+      'Os holandeses não deram origem a esse cortejo.',
+      'Torneios a cavalo inspiraram outras festas, como as cavalhadas.',
+      'Não há relação com a imigração europeia.',
+      'O cortejo é anterior à República.',
+    ],
+    e: 'Irmandades como a de Nossa Senhora do Rosário coroavam reis e rainhas negros, e o cortejo real sobrevive no maracatu.',
+    f: F_MARAC,
+  },
+  {
+    id: 'his-afro-003',
+    t: 'his.afro',
+    d: 2,
+    q: 'A Noite dos Tambores Silenciosos, realizada na segunda-feira de carnaval no Pátio do Terço, no Recife, reúne',
+    o: [
+      'maracatus nação em reverência aos ancestrais negros.',
+      'orquestras de frevo em disputa pelo título de campeã do ano.',
+      'caboclinhos em homenagem aos povos indígenas do Sertão.',
+      'bonecos gigantes em cortejo até a praça do Marco Zero.',
+      'repentistas em torneio de poesia improvisada ao som de violas.',
+    ],
+    w: [
+      'Não é um concurso de frevo.',
+      'O evento é voltado aos maracatus e à ancestralidade africana.',
+      'Os bonecos gigantes são tradição de Olinda.',
+      'Não é um torneio de repente.',
+    ],
+    e: 'À meia-noite, as luzes se apagam e a cerimônia homenageia os antepassados.',
+    f: F_TAMB,
+  },
+  {
+    id: 'his-afro-004',
+    t: 'his.afro',
+    d: 2,
+    q: 'Sociedade abolicionista secreta criada no Recife em 1884, que ajudava escravizados a fugir, sobretudo para o Ceará:',
+    o: [
+      'Clube do Cupim.',
+      'Areópago de Itambé.',
+      'Frente Negra Pernambucana.',
+      'Sociedade Agrícola e Pecuária de Plantadores.',
+      'Liga Social contra o Mocambo.',
+    ],
+    w: [
+      'Agremiação do fim do século XVIII, ligada a ideias iluministas.',
+      'Organização negra da década de 1930.',
+      'Entidade ligada às Ligas Camponesas, na década de 1950.',
+      'Campanha contra moradias precárias no Estado Novo.',
+    ],
+    e: 'Como o cupim, o clube agia escondido, corroendo a escravidão por dentro. O Ceará já havia libertado seus escravizados em 1884.',
+    f: F_CUPIM,
+  },
+  {
+    id: 'his-afro-005',
+    t: 'his.afro',
+    d: 1,
+    q: 'Nascido no Recife e autor de O Abolicionismo, um dos maiores nomes da campanha pelo fim da escravidão foi',
+    o: [
+      'Joaquim Nabuco.',
+      'Frei Caneca.',
+      'Nunes Machado.',
+      'Dantas Barreto.',
+      'Barbosa Lima.',
+    ],
+    w: [
+      'Morreu em 1825, antes da campanha abolicionista.',
+      'Morreu em 1849, durante a Praieira.',
+      'Governou o estado já na Primeira República.',
+      'Governou o estado no começo da República.',
+    ],
+    e: 'Nabuco levou a causa ao Parlamento e às ruas, e a abolição veio em 1888.',
+    f: F_ABOL,
+  },
+  {
+    id: 'his-afro-006',
+    t: 'his.afro',
+    d: 3,
+    q: 'Poeta negro nascido no Recife em 1908, ligado à Frente Negra Pernambucana, que levou a temática afro-brasileira à poesia e ao teatro:',
+    o: [
+      'Solano Trindade.',
+      'Ascenso Ferreira.',
+      'Manuel Bandeira.',
+      'João Cabral de Melo Neto.',
+      'Carlos Pena Filho.',
+    ],
+    w: [
+      'Poeta pernambucano de temas regionais, sem essa militância.',
+      'Poeta modernista recifense, sem ligação com essa organização.',
+      'É o autor de Morte e vida severina.',
+      'Poeta recifense conhecido pelos versos sobre a cidade.',
+    ],
+    e: 'Solano Trindade apoiou o Congresso Afro-Brasileiro de 1934 e escreveu poemas como "Tem gente com fome".',
+    f: F_SOLANO,
+  },
+  {
+    id: 'his-afro-007',
+    t: 'his.afro',
+    d: 1,
+    q: 'Em 1934, o Recife sediou o primeiro Congresso Afro-Brasileiro, organizado sob a liderança de',
+    o: [
+      'Gilberto Freyre.',
+      'Ariano Suassuna.',
+      'Paulo Freire.',
+      'Josué de Castro.',
+      'Celso Furtado.',
+    ],
+    w: [
+      'Era criança na época; liderou o Movimento Armorial em 1970.',
+      'Destacou-se na educação popular décadas depois.',
+      'Ficou conhecido pelos estudos sobre a fome, mas não liderou o congresso.',
+      'Economista ligado à criação da Sudene.',
+    ],
+    e: 'O autor de Casa-grande & Senzala reuniu pesquisadores e representantes da cultura negra.',
+    f: F_CONG,
+  },
+  {
+    id: 'his-afro-008',
+    t: 'his.afro',
+    d: 2,
+    q: 'Sobre os aspectos afro-brasileiros em Pernambuco, assinale a alternativa INCORRETA.',
+    o: [
+      'O trabalho escravizado teve pouca importância na economia açucareira.',
+      'Irmandades religiosas serviram de espaço de organização da população negra.',
+      'O maracatu nação mantém vínculos com terreiros de religiões afro-brasileiras.',
+      'Capoeiristas contribuíram para a formação do passo do frevo.',
+      'Terreiros de Xangô sofreram perseguição policial durante o Estado Novo.',
+    ],
+    w: [
+      'Correta: as irmandades de Nossa Senhora do Rosário são um exemplo.',
+      'Correta: muitas nações têm ligação com casas de Xangô e de jurema.',
+      'Correta: o passo tem influência da ginga da capoeira.',
+      'Correta: houve fechamento de casas e apreensão de objetos sagrados.',
+    ],
+    e: 'A economia do açúcar em Pernambuco dependeu fortemente do trabalho escravizado.',
+    f: F_REPR,
+  },
+];

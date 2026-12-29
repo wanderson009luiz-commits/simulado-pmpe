@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0F1B2D">
+  <meta name="description" content="Treino para o concurso de Soldado da Polícia Militar de Pernambuco.">
+  <title>Alvorada · PM-PE</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css?v=dev">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#/hoje"><img src="icon.svg" alt="" width="28" height="28"> Alvorada</a>
+    <nav aria-label="Seções">
+      <a href="#/hoje" data-rota="hoje">Hoje</a>
+      <a href="#/treinar" data-rota="treinar">Treinar</a>
+      <a href="#/simulado" data-rota="simulado">Simulado</a>
+      <a href="#/painel" data-rota="painel">Painel</a>
+      <a href="#/mais" data-rota="mais">Mais</a>
+    </nav>
+  </header>
+  <p id="aviso" class="aviso" role="status" hidden></p>
+  <main id="tela"><p class="vazio">Carregando as questões…</p></main>
+  <noscript><p class="vazio">Este app precisa de JavaScript ligado.</p></noscript>
+  <script type="module" src="js/app.js?v=dev"></script>
+</body>
+</html>

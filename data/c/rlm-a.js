@@ -1,0 +1,325 @@
+// Raciocínio Lógico (parte A): cartões de regras e fórmulas.
+export default [
+  // Proposições e conectivos
+  {
+    id: 'c-rlm-proposicoes-001',
+    t: 'rlm.proposicoes',
+    p: 'Proposição é a sentença declarativa que pode ser julgada como ____ ou ____.',
+    r: 'verdadeira ou falsa',
+    e: 'Pergunta, ordem, exclamação e sentença aberta ficam de fora.',
+  },
+  {
+    id: 'c-rlm-proposicoes-002',
+    t: 'rlm.proposicoes',
+    p: 'Quando a conjunção “p e q” é verdadeira?',
+    r: 'Somente quando p e q são verdadeiras.',
+  },
+  {
+    id: 'c-rlm-proposicoes-003',
+    t: 'rlm.proposicoes',
+    p: 'Quando a disjunção “p ou q” é falsa?',
+    r: 'Somente quando p e q são falsas.',
+  },
+  {
+    id: 'c-rlm-proposicoes-004',
+    t: 'rlm.proposicoes',
+    p: 'Qual é o único caso em que “se p, então q” é falso?',
+    r: 'p verdadeira e q falsa (V → F).',
+    e: 'É a promessa quebrada: a condição aconteceu e o prometido não veio.',
+  },
+  {
+    id: 'c-rlm-proposicoes-005',
+    t: 'rlm.proposicoes',
+    p: 'Quando o bicondicional “p se, e somente se, q” é verdadeiro?',
+    r: 'Quando p e q têm o mesmo valor lógico.',
+  },
+  {
+    id: 'c-rlm-proposicoes-006',
+    t: 'rlm.proposicoes',
+    p: 'Quando a disjunção exclusiva “ou p, ou q” é verdadeira?',
+    r: 'Quando exatamente uma das duas é verdadeira.',
+  },
+  {
+    id: 'c-rlm-proposicoes-007',
+    t: 'rlm.proposicoes',
+    p: 'Em “se p, então q”, p é condição ____ para q, e q é condição ____ para p.',
+    r: 'suficiente; necessária',
+  },
+  {
+    id: 'c-rlm-proposicoes-008',
+    t: 'rlm.proposicoes',
+    p: '“p somente se q” significa o mesmo que qual condicional?',
+    r: '“Se p, então q”.',
+    e: 'Aqui, q é condição necessária para p.',
+  },
+  {
+    id: 'c-rlm-proposicoes-009',
+    t: 'rlm.proposicoes',
+    p: 'Como se escreve “nem p nem q” em símbolos?',
+    r: '¬p ∧ ¬q, o mesmo que ¬(p ∨ q).',
+  },
+  {
+    id: 'c-rlm-proposicoes-010',
+    t: 'rlm.proposicoes',
+    p: '“Mas”, “porém” e “contudo” funcionam, em Lógica, como qual conectivo?',
+    r: 'Conjunção (∧).',
+  },
+
+  // Falácias
+  {
+    id: 'c-rlm-falacias-001',
+    t: 'rlm.falacias',
+    p: 'O que é uma falácia?',
+    r: 'Um argumento que parece convencer, mas tem um defeito no raciocínio.',
+  },
+  {
+    id: 'c-rlm-falacias-002',
+    t: 'rlm.falacias',
+    p: 'Se p, então q. Ocorreu q. Logo, p. Qual é o nome do erro?',
+    r: 'Falácia da afirmação do consequente.',
+  },
+  {
+    id: 'c-rlm-falacias-003',
+    t: 'rlm.falacias',
+    p: 'Se p, então q. Não ocorreu p. Logo, não q. Qual é o nome do erro?',
+    r: 'Falácia da negação do antecedente.',
+  },
+  {
+    id: 'c-rlm-falacias-004',
+    t: 'rlm.falacias',
+    p: 'Criticar quem fala, em vez de responder ao que foi dito, é a falácia do ____.',
+    r: 'ataque à pessoa (ad hominem)',
+  },
+  {
+    id: 'c-rlm-falacias-005',
+    t: 'rlm.falacias',
+    p: '“Ninguém provou que é falso, logo é verdadeiro.” Que falácia é essa?',
+    r: 'Apelo à ignorância.',
+  },
+  {
+    id: 'c-rlm-falacias-006',
+    t: 'rlm.falacias',
+    p: 'Apresentar só duas saídas quando existem outras é o ____.',
+    r: 'falso dilema',
+  },
+  {
+    id: 'c-rlm-falacias-007',
+    t: 'rlm.falacias',
+    p: 'Usar a própria conclusão como premissa é a ____.',
+    r: 'petição de princípio (raciocínio circular)',
+  },
+  {
+    id: 'c-rlm-falacias-008',
+    t: 'rlm.falacias',
+    p: 'Tirar uma regra geral de poucos casos é a ____.',
+    r: 'generalização apressada',
+  },
+  {
+    id: 'c-rlm-falacias-009',
+    t: 'rlm.falacias',
+    p: '“Veio depois, então foi causado por aquilo.” Que falácia é essa?',
+    r: 'Falsa causa (post hoc).',
+  },
+  {
+    id: 'c-rlm-falacias-010',
+    t: 'rlm.falacias',
+    p: 'Distorcer a tese do outro para atacá-la com mais facilidade é a falácia do ____.',
+    r: 'espantalho',
+  },
+  {
+    id: 'c-rlm-falacias-011',
+    t: 'rlm.falacias',
+    p: 'Dizer, sem provar, que um passo levará a uma cadeia de desastres é a falácia do ____.',
+    r: 'declive escorregadio (bola de neve)',
+  },
+  {
+    id: 'c-rlm-falacias-012',
+    t: 'rlm.falacias',
+    p: 'Defender que algo é verdadeiro porque muita gente acredita é o ____.',
+    r: 'apelo à maioria (ad populum)',
+  },
+
+  // Argumentação
+  {
+    id: 'c-rlm-argumentacao-001',
+    t: 'rlm.argumentacao',
+    p: 'Quando um argumento é válido?',
+    r: 'Quando é impossível as premissas serem verdadeiras e a conclusão falsa.',
+    e: 'A validade está na forma, e não na verdade de cada frase.',
+  },
+  {
+    id: 'c-rlm-argumentacao-002',
+    t: 'rlm.argumentacao',
+    p: 'Modus ponens: se p, então q; p; logo ____.',
+    r: 'q',
+  },
+  {
+    id: 'c-rlm-argumentacao-003',
+    t: 'rlm.argumentacao',
+    p: 'Modus tollens: se p, então q; não q; logo ____.',
+    r: 'não p',
+  },
+  {
+    id: 'c-rlm-argumentacao-004',
+    t: 'rlm.argumentacao',
+    p: 'Silogismo hipotético: de p → q e q → r conclui-se ____.',
+    r: 'p → r',
+  },
+  {
+    id: 'c-rlm-argumentacao-005',
+    t: 'rlm.argumentacao',
+    p: 'Silogismo disjuntivo: p ou q; não p; logo ____.',
+    r: 'q',
+  },
+  {
+    id: 'c-rlm-argumentacao-006',
+    t: 'rlm.argumentacao',
+    p: 'Qual é a contrapositiva de “se p, então q”?',
+    r: '“Se não q, então não p”, que tem sempre o mesmo valor.',
+  },
+  {
+    id: 'c-rlm-argumentacao-007',
+    t: 'rlm.argumentacao',
+    p: 'Qual é a diferença entre dedução e indução?',
+    r: 'Na dedução válida a conclusão é garantida; na indução ela é apenas provável.',
+  },
+  {
+    id: 'c-rlm-argumentacao-008',
+    t: 'rlm.argumentacao',
+    p: 'O raciocínio por analogia leva o resultado de um caso para outro ____.',
+    r: 'semelhante',
+    e: 'A conclusão é provável, nunca garantida.',
+  },
+  {
+    id: 'c-rlm-argumentacao-009',
+    t: 'rlm.argumentacao',
+    p: 'Em problemas de verdades e mentiras, o que procurar primeiro?',
+    r: 'Duas falas que se contradizem: uma é verdadeira e a outra é falsa.',
+  },
+  {
+    id: 'c-rlm-argumentacao-010',
+    t: 'rlm.argumentacao',
+    p: 'Em problemas de ordenação, por onde começar?',
+    r: 'Pelas posições fixas e pelos blocos, como “logo depois” e “ao lado”.',
+  },
+
+  // Diagramas lógicos
+  {
+    id: 'c-rlm-diagramas-001',
+    t: 'rlm.diagramas',
+    p: 'Como se desenha “todo A é B”?',
+    r: 'O conjunto A inteiro dentro de B.',
+  },
+  {
+    id: 'c-rlm-diagramas-002',
+    t: 'rlm.diagramas',
+    p: 'Como se desenha “nenhum A é B”?',
+    r: 'A e B sem nenhuma parte em comum.',
+  },
+  {
+    id: 'c-rlm-diagramas-003',
+    t: 'rlm.diagramas',
+    p: 'O que a frase “algum A é B” garante?',
+    r: 'Que há pelo menos um elemento na interseção de A e B.',
+    e: 'Não garante que exista A fora de B.',
+  },
+  {
+    id: 'c-rlm-diagramas-004',
+    t: 'rlm.diagramas',
+    p: 'União de três conjuntos: n(A ∪ B ∪ C) = ?',
+    r: 'n(A) + n(B) + n(C) − n(A∩B) − n(A∩C) − n(B∩C) + n(A∩B∩C)',
+  },
+  {
+    id: 'c-rlm-diagramas-005',
+    t: 'rlm.diagramas',
+    p: 'Em três conjuntos, como achar quantos estão em exatamente dois?',
+    r: 'Soma das três interseções duplas menos três vezes a tripla.',
+  },
+  {
+    id: 'c-rlm-diagramas-006',
+    t: 'rlm.diagramas',
+    p: 'Ao preencher um diagrama com números, por onde começar?',
+    r: 'Pela interseção de todos os conjuntos, seguindo de dentro para fora.',
+  },
+
+  // Contagem
+  {
+    id: 'c-rlm-contagem-001',
+    t: 'rlm.contagem',
+    p: 'Em etapas sucessivas (uma e outra), as quantidades de possibilidades se ____.',
+    r: 'multiplicam',
+    e: 'Em alternativas que se excluem (uma ou outra), elas se somam.',
+  },
+  {
+    id: 'c-rlm-contagem-002',
+    t: 'rlm.contagem',
+    p: 'De quantas formas se ordenam n objetos diferentes em fila?',
+    r: 'n! (n fatorial)',
+  },
+  {
+    id: 'c-rlm-contagem-003',
+    t: 'rlm.contagem',
+    p: 'Como contar os anagramas de uma palavra com letras repetidas?',
+    r: 'n! dividido pelo fatorial de cada quantidade repetida.',
+  },
+  {
+    id: 'c-rlm-contagem-004',
+    t: 'rlm.contagem',
+    p: 'Permutação circular de n pessoas: quantas disposições existem?',
+    r: '(n − 1)!',
+    e: 'Fixa-se uma pessoa e ordenam-se as outras.',
+  },
+  {
+    id: 'c-rlm-contagem-005',
+    t: 'rlm.contagem',
+    p: 'Quando usar arranjo e quando usar combinação?',
+    r: 'Arranjo quando a ordem ou a função importa; combinação quando não importa.',
+  },
+  {
+    id: 'c-rlm-contagem-006',
+    t: 'rlm.contagem',
+    p: 'Qual é a fórmula da combinação C(n,k)?',
+    r: 'n! ÷ [k! × (n − k)!]',
+  },
+
+  // Probabilidade
+  {
+    id: 'c-rlm-probabilidade-001',
+    t: 'rlm.probabilidade',
+    p: 'Na probabilidade clássica, divide-se o número de casos ____ pelo número de casos ____.',
+    r: 'favoráveis; possíveis',
+    e: 'Vale quando todos os resultados são igualmente prováveis.',
+  },
+  {
+    id: 'c-rlm-probabilidade-002',
+    t: 'rlm.probabilidade',
+    p: 'P(A ou B) = ?',
+    r: 'P(A) + P(B) − P(A e B)',
+    e: 'A interseção é descontada porque foi contada duas vezes.',
+  },
+  {
+    id: 'c-rlm-probabilidade-003',
+    t: 'rlm.probabilidade',
+    p: 'Para dois eventos independentes, P(A e B) = ?',
+    r: 'P(A) × P(B)',
+  },
+  {
+    id: 'c-rlm-probabilidade-004',
+    t: 'rlm.probabilidade',
+    p: 'Qual é o atalho para calcular a chance de “pelo menos um”?',
+    r: '1 − a chance de nenhum.',
+  },
+  {
+    id: 'c-rlm-probabilidade-005',
+    t: 'rlm.probabilidade',
+    p: 'Probabilidade condicional: P(A dado B) = ?',
+    r: 'P(A e B) ÷ P(B)',
+    e: 'O espaço amostral passa a ser só o que atende a B.',
+  },
+  {
+    id: 'c-rlm-probabilidade-006',
+    t: 'rlm.probabilidade',
+    p: 'No lançamento de dois dados, qual soma é a mais provável e quantos casos ela tem?',
+    r: 'A soma 7, com 6 dos 36 casos.',
+  },
+];
