@@ -81,7 +81,7 @@ main { max-width: 46rem; margin: 0 auto; padding: 1rem 1rem 4rem; }
 
 .linha { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
 .linha.quebra { flex-wrap: wrap; justify-content: flex-start; margin-top: .6rem; }
-.linha > .botao { flex-shrink: 0; white-space: nowrap; }
+.linha > h2 + .botao { flex-shrink: 0; white-space: nowrap; }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
 
 .barra { flex: 1; height: 8px; min-width: 4rem; background: var(--linha); border-radius: 99px; overflow: hidden; }
